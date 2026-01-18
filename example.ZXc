@@ -1,5 +1,0 @@
-import OS
-import RaspburryPi
-
--os reload 777
-rpi _set OS = USB(OS_BOOT)
