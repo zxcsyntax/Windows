@@ -2,7 +2,7 @@ import permission
 import OS
 import RaspburryPi
 
-perm _request system(administrator)
--os reload 777
-rpi _set OS = USB(OS_BOOT)
-perm _deposit system(administrator)
+perm _request system(administrator);
+-os reload 777;
+rpi _set OS = USB(OS_BOOT);
+perm _deposit system(administrator);
